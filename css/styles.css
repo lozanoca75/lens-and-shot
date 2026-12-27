@@ -198,6 +198,14 @@ hr { border: none; border-top: 1px solid var(--color-border); margin: 16px 0; }
 .btn-link { color: var(--color-primary); font-weight: 600; text-decoration: none; background: none; border: none; cursor: pointer; font-size: 0.95rem; text-align: right; }
 .btn-link:hover { text-decoration: underline; }
 
+.header-logo, .nav-btn, .action-btn { white-space: nowrap; }
+
+@media (max-width: 1300px) and (min-width: 769px) {
+    .header { flex-wrap: wrap; gap: 12px 24px; padding: 14px 24px; }
+    .header-search { order: 3; width: 100%; }
+    .header-search input { width: 100%; }
+}
+
 /* =========================================
    9. RESPONSIVE DESIGN (Adaptación al Zoom y Pantallas)
 ========================================= */
